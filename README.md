@@ -21,7 +21,7 @@ Name: 신주용 (Shin Juyong)
 Role: AI Engineer
 Education: 경상국립대학교 제어계측공학
 Location: South Korea 🇰🇷
-Awards: 🥇 대상 (2025 국민체육진흥공단 공공데이터 활용 경진대회) · 🥉 우수상 (AI NoCode·MCP Hackathon 시즌 2) · 🥉 우수상 선정 (2026 관광데이터 활용 공모전)
+Awards: 🥇 대상 (2025 국민체육진흥공단 공공데이터 활용 경진대회) · 🥉 우수상 (AI NoCode·MCP Hackathon 시즌 2) · 🥉 우수상 선정 (2026 관광데이터 활용 공모전) · 🥉 우수상 (2026 청년 CAREER FAIR AI 해커톤) · 🏅 챌린저상 (2026 성평등 AI 벤치마크 챌린지)
 Kaggle: Competitions Expert 🥈x3 🥉x3
 Language: TOEIC Speaking IH (150점)
 Interests: Data Analysis, ML Modeling & AI Agents, LLM & Generative AI, AI Service Development, Workflow Automation
@@ -58,6 +58,8 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | [**2026 Fast Builderthon**](https://fastcampus.co.kr/builderthon2026) | 본선 진출 | 패스트캠퍼스 | 2026.01 |
 | [**2026 AI Blockchain Challenge in Daegu**](https://www.im-challenge.com/) | 본선 진출 | iM뱅크 / 대구디지털혁신진흥원 | 2026.09 |
 | [**2026 관광데이터 활용 공모전** (웹·앱 구현 부문)](https://modooitgil.onrender.com) | 🥉 우수상 선정<br/>(성균관대학교 AI중심대학사업단장상) | 한국관광공사 | 시상식 미정 |
+| [**2026 청년 CAREER FAIR AI 해커톤**](https://korcham-careerfair.com/hackathon) | 🥉 우수상<br/>(대한상공회의소 회장상) | 대한상공회의소 | 2026.12 |
+| [**2026 성평등 AI 벤치마크 챌린지**](https://mogefdatacontest.co.kr/notice_detail.jsp?idx=45) | 🏅 챌린저상 | 성평등가족부 | 2026.12 |
 
 </div>
 
@@ -251,6 +253,8 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | **LearnNexus HRD** | MSA 기반 기업 교육 기획·매칭 통합 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/SKALA-MSA-CAPSTONE) |
 | **ARGUS** | 금융상품 판매 리스크 사전검증 AI 컴플라이언스 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/skala-mini-project) |
 | **모두잇길** | 관광약자 맞춤 무장애 여행 일정 플래너 | 🥉 우수상 선정 | [![Service](https://img.shields.io/badge/Service-46E3B7?style=flat-square&logo=render&logoColor=black)](https://modooitgil.onrender.com) |
+| **성평등 AI 안전 프롬프트** | 생성형 AI가 성별 편향·위험 요청에 안전하게 답하도록 하는 시스템 프롬프트 설계 | 🏅 챌린저상 | [![Portfolio](https://img.shields.io/badge/Portfolio-2349C8?style=flat-square&logo=vercel&logoColor=white)](https://shinjuyong-portfolio.vercel.app/projects/gender-fair-ai) |
+| **온소리** | 시각장애·저시력 청년을 위한 종이 서류 음성 안내 AI 서비스 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-000000?style=flat-square&logo=vercel&logoColor=white)](https://onsori.vercel.app) |
 
 </div>
 
