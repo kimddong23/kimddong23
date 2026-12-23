@@ -22,7 +22,7 @@ Role: AI Engineer
 Education: 경상국립대학교 제어계측공학
 Location: South Korea 🇰🇷
 Awards: 🥇 대상 (2025 국민체육진흥공단 공공데이터 활용 경진대회) · 🥉 우수상 (AI NoCode·MCP Hackathon 시즌 2) · 🥉 우수상 선정 (2026 관광데이터 활용 공모전) · 🥉 우수상 (2026 청년 CAREER FAIR AI 해커톤) · 🏅 챌린저상 (2026 성평등 AI 벤치마크 챌린지)
-Kaggle: Competitions Expert 🥈x3 🥉x3
+Kaggle: Competitions Expert 🥈x3 🥉x4
 Language: TOEIC Speaking IH (150점)
 Interests: Data Analysis, ML Modeling & AI Agents, LLM & Generative AI, AI Service Development, Workflow Automation
 Email: robotshin96@gmail.com
@@ -88,12 +88,13 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | [**PTCG AI Battle Challenge**](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/pokemon-tcg-silver-medal.png) (312/6807, Top 4.6%) | The Pokémon Company | 2026.09 |
 | [**Cell Tracking During Development**](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/biohub-cell-tracking-bronze-medal.png) (347/3947, Top 8.8%) | Biohub SF | 2026.09 |
 | [**Kaggriculture**](https://www.kaggle.com/competitions/kaggriculture) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/kaggriculture-bronze-medal.png) (756/10148, Top 7.4%) | Google | 2026.10 |
+| [**ARC Prize 2026 - ARC-AGI-2**](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/arc-agi-2-bronze-medal.png) (210/3543, Top 5.9%) | ARC Prize Foundation | 2026.11 |
 
 </div>
 
 > 메달 클릭 시 Kaggle 인증서로 이동합니다.
 >
-> 📈 **Public → Private 순위 상승**: MABe 620등 → **200등** (+420↑) · AI Agent Security 380등 → **218등** (+162↑)
+> 📈 **Public → Private 순위 상승**: MABe 620등 → **200등** (+420↑) · AI Agent Security 380등 → **218등** (+162↑) · ARC-AGI-2 314등 → **210등** (+104↑)
 
 <br/>
 
