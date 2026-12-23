@@ -245,7 +245,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | 프로젝트 | 설명 | 수상 | 링크 |
 |:--------|:----|:----:|:----:|
 | **마음의 책장** | 학대 피해 아동 심리 치유 AI 동화 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/ReadyToWorkNow/maum-chaekjang) |
-| **NEXT FIT** | AI 기반 신입 개발자 취업 준비 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/ReadyToWorkNow/NEXT-FIT) |
+| **NEXT FIT** | AI 기반 신입 개발자 취업 준비 플랫폼 | - | - |
 | **조항줍줍** | AI NoCode·MCP Hackathon 시즌 2 출품작 | 🥉 우수상 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/AI-NoCode-MCP-Hackathon-2/Johang-JoopJoop) |
 | **숨어있는 재능을 찾아서** | 청소년 스포츠 재능 발굴·육성 플랫폼 | 🥇 대상 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kspo-2025-opendata-contest/Hidden-Talent) |
 | **Safe-Kid** | AI 기반 아동학대 조기 예방 및 지역사회 보호체계 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/AI-Contest-Promote-Childrens-Rights/Safe-Kid/tree/main) |
