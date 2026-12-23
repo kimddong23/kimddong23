@@ -59,7 +59,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | [**2026 AI Blockchain Challenge in Daegu**](https://www.im-challenge.com/) | 본선 진출 | iM뱅크 / 대구디지털혁신진흥원 | 2026.09 |
 | [**2026 관광데이터 활용 공모전** (웹·앱 구현 부문)](https://modooitgil.onrender.com) | 🥉 우수상<br/>(성균관대학교 AI중심대학사업단장상) | 한국관광공사 | 2026.10 |
 | [**2026 청년 CAREER FAIR AI 해커톤**](https://korcham-careerfair.com/hackathon) | 🥉 우수상<br/>(대한상공회의소 회장상) | 대한상공회의소 | 2026.12 |
-| [**2026 성평등 AI 벤치마크 챌린지**](https://mogefdatacontest.co.kr/notice_detail.jsp?idx=45) | 🏅 챌린저상<br/>(본상 5팀과 별도로 30팀 선정) | 성평등가족부 | 2026.12 |
+| [**2026 성평등 AI 벤치마크 챌린지**](https://mogefdatacontest.co.kr/notice_detail.jsp?idx=45) | 🏅 챌린저상 | 성평등가족부 | 2026.12 |
 
 </div>
 
