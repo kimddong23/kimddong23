@@ -176,23 +176,15 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
 <img src="https://img.shields.io/badge/GPT-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grok-000000?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=LangChain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
 <img src="https://img.shields.io/badge/RAG-4B5563?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/LoRA_Fine--tuning-4B5563?style=flat-square&logoColor=white"/>
 
 **AI/ML**
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/LightGBM-3A7D44?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black"/>
-<img src="https://img.shields.io/badge/Optuna-2E6DB4?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
@@ -201,25 +193,13 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 **Backend & Frontend** (AI-assisted)
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 
-**Database**
+**Database & Infra**
 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-
-**Deployment**
-
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
 
 **Tools**
 
@@ -228,7 +208,6 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white"/>
 <img src="https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agent_Skills-4B5563?style=flat-square&logoColor=white"/>
 
 </div>
 
@@ -246,11 +225,10 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | **NEXT FIT** | AI 기반 신입 개발자 취업 준비 플랫폼 | - | - |
 | **조항줍줍** | AI NoCode·MCP Hackathon 시즌 2 출품작 | 🥉 우수상 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/AI-NoCode-MCP-Hackathon-2/Johang-JoopJoop) |
 | **숨어있는 재능을 찾아서** | 청소년 스포츠 재능 발굴·육성 플랫폼 | 🥇 대상 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kspo-2025-opendata-contest/Hidden-Talent) |
-| **Safe-Kid** | AI 기반 아동학대 조기 예방 및 지역사회 보호체계 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/AI-Contest-Promote-Childrens-Rights/Safe-Kid/tree/main) |
-| **Focus Timer** | XGBoost·MAB 기반 개인 맞춤형 AI 집중 타이머 | 본선 진출 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/2026-AI-HACKATHON-FAST-BUILDERTHON/Focus-Timer) |
+| **Focus Timer** | 완주 확률을 예측하고 집중·휴식 시간을 추천하는 AI 타이머 | 본선 진출 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/2026-AI-HACKATHON-FAST-BUILDERTHON/Focus-Timer) |
 | **런치 배틀** | Spring Boot 기반 사내 점심 선정 서비스 · BFS 최단 경로 탐색 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/skala-backend-lunch-battle) |
 | **LearnNexus HRD** | MSA 기반 기업 교육 기획·매칭 통합 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/SKALA-MSA-CAPSTONE) |
-| **ARGUS** | 금융상품 판매 리스크 사전검증 AI 컴플라이언스 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/skala-mini-project) |
+| **ARGUS** | 금융상품 판매 리스크 사전검증 AI 컴플라이언스 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/skala-mini-project-web/mini-project) |
 | **모두잇길** | 관광약자 맞춤 무장애 여행 일정 플래너 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-46E3B7?style=flat-square&logo=render&logoColor=black)](https://modooitgil.onrender.com) |
 | **성평등 AI 안전 프롬프트** | 생성형 AI가 성별 편향·위험 요청에 안전하게 답하도록 하는 시스템 프롬프트 설계 | 🏅 챌린저상 | [![Portfolio](https://img.shields.io/badge/Portfolio-2349C8?style=flat-square&logo=vercel&logoColor=white)](https://shinjuyong-portfolio.vercel.app/projects/gender-fair-ai) |
 | **온소리** | 시각장애·저시력 청년을 위한 종이 서류 음성 안내 AI 서비스 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-000000?style=flat-square&logo=vercel&logoColor=white)](https://onsori.vercel.app) |
