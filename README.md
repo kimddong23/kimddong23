@@ -155,7 +155,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | 2024.07 ~ 2024.08 | LG Aimers 5기 | LG AI Research |
 | 2024.10 ~ 2024.12 | LG Aimers 5기 AI 실습 교육 | LG AI Research |
 | 2025.06 ~ 2025.12 | **광주 인공지능사관학교 6기** (자연어처리반) | 인공지능산업융합사업단 |
-| 2026.07 ~ 진행중 | **SKALA 4기** (SK그룹 채용연계 AI 과정) | SK AX |
+| 2026.07 ~ 2026.12 | **SKALA 4기 수료** (SK그룹 채용연계 AI 과정) | SK AX |
 
 </div>
 
