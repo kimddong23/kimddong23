@@ -51,16 +51,16 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 <div align="center">
 
-| 대회명 | 결과 | 주최/주관 | 날짜 |
-|:------|:----:|:----:|:----:|
-| [**AI NoCode·MCP Hackathon 시즌 2**](https://www.youtube.com/shorts/R958NZzaz28) | 🥉 우수상 | 과학기술정보통신부 / 한국지능정보사회진흥원(NIA) | 2025.11 |
-| [**2025 국민체육진흥공단 공공데이터 활용 경진대회**](https://m.sports.naver.com/general/article/311/0001955961) | 🥇 **대상** | 국민체육진흥공단 | 2025.12 |
-| [**2026 Fast Builderthon**](https://www.aitimes.com/news/articleView.html?idxno=205533) | 본선 진출 | 패스트캠퍼스 | 2026.01 |
-| [**2026 AI Blockchain Challenge in Daegu**](https://www.im-challenge.com/) | 본선 진출 | iM뱅크 / 대구디지털혁신진흥원 | 2026.09 |
-| [**2026 관광데이터 활용 공모전** (웹·앱 구현 부문)](https://modooitgil.onrender.com) | 🥉 우수상<br/>(성균관대학교 AI중심대학사업단장상) | 한국관광공사 | 2026.10 |
-| [**2026 청년 CAREER FAIR AI 해커톤**](https://korcham-careerfair.com/hackathon) | 🥉 우수상<br/>(대한상공회의소 회장상) | 대한상공회의소 | 2026.12 |
-| [**2026 성평등 AI 벤치마크 챌린지**](https://mogefdatacontest.co.kr/notice_detail.jsp?idx=45) | 🏅 챌린저상 | 성평등가족부 | 2026.12 |
-| [**2026 서울 야간경제 활성화 해커톤**](https://aifactory.space/ko/competitions/9320) | 본선 진출 | 서울특별시 / 서울창업허브·서울경제진흥원(SBA) | 2026.12 |
+| 날짜 | 대회명 | 결과 | 주최/주관 |
+|:----:|:------|:----:|:----:|
+| 2026.12 | [**2026 서울 야간경제 활성화 해커톤**](https://aifactory.space/ko/competitions/9320) | 본선 진출 | 서울특별시 / 서울창업허브·서울경제진흥원(SBA) |
+| 2026.12 | **2026 성평등 AI 벤치마크 챌린지** | 🏅 챌린저상 | 성평등가족부 |
+| 2026.12 | [**2026 청년 CAREER FAIR AI 해커톤**](https://korcham-careerfair.com/hackathon) | 🥉 우수상<br/>(대한상공회의소 회장상) | 대한상공회의소 |
+| 2026.10 | [**2026 관광데이터 활용 공모전** (웹·앱 구현 부문)](https://modooitgil.onrender.com) | 🥉 우수상<br/>(성균관대학교 AI중심대학사업단장상) | 한국관광공사 |
+| 2026.09 | [**2026 AI Blockchain Challenge in Daegu**](https://www.im-challenge.com/) | 본선 진출 | iM뱅크 / 대구디지털혁신진흥원 |
+| 2026.01 | [**2026 Fast Builderthon**](https://www.aitimes.com/news/articleView.html?idxno=205533) | 본선 진출 | 패스트캠퍼스 |
+| 2025.12 | [**2025 국민체육진흥공단 공공데이터 활용 경진대회**](https://m.sports.naver.com/general/article/311/0001955961) | 🥇 **대상** | 국민체육진흥공단 |
+| 2025.11 | [**AI NoCode·MCP Hackathon 시즌 2**](https://www.youtube.com/shorts/R958NZzaz28) | 🥉 우수상 | 과학기술정보통신부 / 한국지능정보사회진흥원(NIA) |
 
 </div>
 
@@ -80,15 +80,15 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 <div align="center">
 
-| 대회 | 성적 | 주최 | 날짜 |
-|:----|:----|:----:|:----:|
-| [**CAFA 6 Protein Function Prediction**](https://www.kaggle.com/competitions/cafa-6-protein-function-prediction) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/cafa6-silver-medal.png) (112/2259, Top 5.0%) | Iowa State University | 2026.06 |
-| [**Orbit Wars**](https://www.kaggle.com/competitions/orbit-wars) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/orbit-wars-silver-medal.png) (211/4729, Top 4.5%) | Google | 2026.07 |
-| [**AI Agent Security**](https://www.kaggle.com/competitions/ai-agent-security-multi-step-tool-attacks) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/ai-agent-security-bronze-medal.png) (218/4186, Top 5.2%) | OpenAI · Google · IEEE | 2026.09 |
-| [**PTCG AI Battle Challenge**](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/pokemon-tcg-silver-medal.png) (312/6807, Top 4.6%) | The Pokémon Company | 2026.09 |
-| [**Cell Tracking During Development**](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/biohub-cell-tracking-bronze-medal.png) (347/3947, Top 8.8%) | Biohub SF | 2026.09 |
-| [**Kaggriculture**](https://www.kaggle.com/competitions/kaggriculture) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/kaggriculture-bronze-medal.png) (756/10148, Top 7.4%) | Google | 2026.10 |
-| [**ARC Prize 2026 - ARC-AGI-2**](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/arc-agi-2-bronze-medal.png) (210/3543, Top 5.9%) | ARC Prize Foundation | 2026.11 |
+| 날짜 | 대회 | 성적 | 주최 |
+|:----:|:----|:----|:----:|
+| 2026.11 | [**ARC Prize 2026 - ARC-AGI-2**](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/arc-agi-2-bronze-medal.png) (210/3543, Top 5.9%) | ARC Prize Foundation |
+| 2026.10 | [**Kaggriculture**](https://www.kaggle.com/competitions/kaggriculture) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/kaggriculture-bronze-medal.png) (756/10148, Top 7.4%) | Google |
+| 2026.09 | [**Cell Tracking During Development**](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/biohub-cell-tracking-bronze-medal.png) (347/3947, Top 8.8%) | Biohub SF |
+| 2026.09 | [**PTCG AI Battle Challenge**](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/pokemon-tcg-silver-medal.png) (312/6807, Top 4.6%) | The Pokémon Company |
+| 2026.09 | [**AI Agent Security**](https://www.kaggle.com/competitions/ai-agent-security-multi-step-tool-attacks) | [<img src="./assets/medal-bronze.png" width="14"/> **Bronze**](./assets/ai-agent-security-bronze-medal.png) (218/4186, Top 5.2%) | OpenAI · Google · IEEE |
+| 2026.07 | [**Orbit Wars**](https://www.kaggle.com/competitions/orbit-wars) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/orbit-wars-silver-medal.png) (211/4729, Top 4.5%) | Google |
+| 2026.06 | [**CAFA 6 Protein Function Prediction**](https://www.kaggle.com/competitions/cafa-6-protein-function-prediction) | [<img src="./assets/medal-silver.png" width="14"/> **Silver**](./assets/cafa6-silver-medal.png) (112/2259, Top 5.0%) | Iowa State University |
 
 </div>
 
@@ -151,12 +151,12 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 | 기간 | 교육명 | 기관 |
 |:----:|:------|:----:|
-| 2023.07 ~ 2023.08 | LG Aimers 3기 | LG AI Research |
-| 2023.10 ~ 2024.05 | **Upstage AI Lab 1기** | Upstage · 패스트캠퍼스 |
-| 2024.07 ~ 2024.08 | LG Aimers 5기 | LG AI Research |
-| 2024.10 ~ 2024.12 | LG Aimers 5기 AI 실습 교육 | LG AI Research |
-| 2025.06 ~ 2025.12 | **광주 인공지능사관학교 6기** (자연어처리반) | 인공지능산업융합사업단 |
 | 2026.07 ~ 2026.12 | **SKALA 4기 수료** (SK그룹 채용연계 AI 과정) | SK AX |
+| 2025.06 ~ 2025.12 | **광주 인공지능사관학교 6기** (자연어처리반) | 인공지능산업융합사업단 |
+| 2024.10 ~ 2024.12 | LG Aimers 5기 AI 실습 교육 | LG AI Research |
+| 2024.07 ~ 2024.08 | LG Aimers 5기 | LG AI Research |
+| 2023.10 ~ 2024.05 | **Upstage AI Lab 1기** | Upstage · 패스트캠퍼스 |
+| 2023.07 ~ 2023.08 | LG Aimers 3기 | LG AI Research |
 
 </div>
 
@@ -216,23 +216,23 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 ---
 
-## Featured Projects
+## Projects
 
 <div align="center">
 
-| 프로젝트 | 설명 | 대회 성과 | 링크 |
-|:--------|:----|:----:|:----:|
-| **마음의 책장** | 학대 피해 아동 심리 치유 AI 동화 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/ReadyToWorkNow/maum-chaekjang) |
-| **NEXT FIT** | AI 기반 신입 개발자 취업 준비 플랫폼 | - | - |
-| **조항줍줍** | AI NoCode·MCP Hackathon 시즌 2 출품작 | 🥉 우수상 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/AI-NoCode-MCP-Hackathon-2/Johang-JoopJoop) |
-| **숨어있는 재능을 찾아서** | 청소년 스포츠 재능 발굴·육성 플랫폼 | 🥇 대상 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kspo-2025-opendata-contest/Hidden-Talent) |
-| **Focus Timer** | 완주 확률을 예측하고 집중·휴식 시간을 추천하는 AI 타이머 | 본선 진출 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/2026-AI-HACKATHON-FAST-BUILDERTHON/Focus-Timer) |
-| **런치 배틀** | Spring Boot 기반 사내 점심 선정 서비스 · BFS 최단 경로 탐색 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/skala-backend-lunch-battle) |
-| **LearnNexus HRD** | MSA 기반 기업 교육 기획·매칭 통합 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/SKALA-MSA-CAPSTONE) |
-| **ARGUS** | 금융상품 판매 리스크 사전검증 AI 컴플라이언스 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/skala-mini-project-web/mini-project) |
-| **모두잇길** | 관광약자 맞춤 무장애 여행 일정 플래너 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-46E3B7?style=flat-square&logo=render&logoColor=black)](https://modooitgil.onrender.com) |
-| **성평등 AI 안전 프롬프트** | 생성형 AI가 성별 편향·위험 요청에 안전하게 답하도록 하는 시스템 프롬프트 설계 | 🏅 챌린저상 | [![Portfolio](https://img.shields.io/badge/Portfolio-2349C8?style=flat-square&logo=vercel&logoColor=white)](https://shinjuyong-portfolio.vercel.app/projects/gender-fair-ai) |
-| **온소리** | 시각장애·저시력 청년을 위한 종이 서류 음성 안내 AI 서비스 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-000000?style=flat-square&logo=vercel&logoColor=white)](https://onsori.vercel.app) |
+| 수행 시기 | 프로젝트 | 설명 | 링크 |
+|:----:|:--------|:----|:----:|
+| 2026.11 | **온소리** | 시각장애·저시력 청년을 위한 종이 서류 음성 안내 AI 서비스 | [![Service](https://img.shields.io/badge/Service-000000?style=flat-square&logo=vercel&logoColor=white)](https://onsori.vercel.app) |
+| 2026.11 | **성평등 AI 안전 프롬프트** | 생성형 AI가 성별 편향·위험 요청에 안전하게 답하도록 하는 시스템 프롬프트 설계 | [![Portfolio](https://img.shields.io/badge/Portfolio-2349C8?style=flat-square&logo=vercel&logoColor=white)](https://shinjuyong-portfolio.vercel.app/projects/gender-fair-ai) |
+| 2026.09 | **모두잇길** | 관광약자 맞춤 무장애 여행 일정 플래너 | [![Service](https://img.shields.io/badge/Service-46E3B7?style=flat-square&logo=render&logoColor=black)](https://modooitgil.onrender.com) |
+| 2026.09 | **ARGUS** | 금융상품 판매 리스크 사전검증 AI 컴플라이언스 플랫폼 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/skala-mini-project-web/mini-project) |
+| 2026.08 | **LearnNexus HRD** | MSA 기반 기업 교육 기획·매칭 통합 플랫폼 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/SKALA-MSA-CAPSTONE) |
+| 2026.08 | **런치 배틀** | Spring Boot 기반 사내 점심 선정 서비스 · BFS 최단 경로 탐색 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kimddong23/skala-backend-lunch-battle) |
+| 2026.01 | **Focus Timer** | 완주 확률을 예측하고 집중·휴식 시간을 추천하는 AI 타이머 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/2026-AI-HACKATHON-FAST-BUILDERTHON/Focus-Timer) |
+| 2025.12 | **숨어있는 재능을 찾아서** | 청소년 스포츠 재능 발굴·육성 플랫폼 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kspo-2025-opendata-contest/Hidden-Talent) |
+| 2025.11 | **조항줍줍** | 근로계약서에서 불리한 조항을 찾아 쉬운 말로 설명하는 서비스 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/AI-NoCode-MCP-Hackathon-2/Johang-JoopJoop) |
+| 2025.11 | **NEXT FIT** | AI 기반 신입 개발자 취업 준비 플랫폼 | - |
+| 2025.11 | **마음의 책장** | 학대 피해 아동 심리 치유 AI 동화 플랫폼 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/ReadyToWorkNow/maum-chaekjang) |
 
 </div>
 
