@@ -51,7 +51,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 <div align="center">
 
-| 대회명 | 수상 | 주최/주관 | 날짜 |
+| 대회명 | 결과 | 주최/주관 | 날짜 |
 |:------|:----:|:----:|:----:|
 | [**AI NoCode·MCP Hackathon 시즌 2**](https://www.youtube.com/shorts/R958NZzaz28) | 🥉 우수상 | 과학기술정보통신부 / 한국지능정보사회진흥원(NIA) | 2025.11 |
 | [**2025 국민체육진흥공단 공공데이터 활용 경진대회**](https://m.sports.naver.com/general/article/311/0001955961) | 🥇 **대상** | 국민체육진흥공단 | 2025.12 |
@@ -60,6 +60,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | [**2026 관광데이터 활용 공모전** (웹·앱 구현 부문)](https://modooitgil.onrender.com) | 🥉 우수상<br/>(성균관대학교 AI중심대학사업단장상) | 한국관광공사 | 2026.10 |
 | [**2026 청년 CAREER FAIR AI 해커톤**](https://korcham-careerfair.com/hackathon) | 🥉 우수상<br/>(대한상공회의소 회장상) | 대한상공회의소 | 2026.12 |
 | [**2026 성평등 AI 벤치마크 챌린지**](https://mogefdatacontest.co.kr/notice_detail.jsp?idx=45) | 🏅 챌린저상 | 성평등가족부 | 2026.12 |
+| [**2026 서울 야간경제 활성화 해커톤**](https://aifactory.space/ko/competitions/9320) | 본선 진출 | 서울특별시 / 서울창업허브·서울경제진흥원(SBA) | 2026.12 |
 
 </div>
 
@@ -219,7 +220,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 
 <div align="center">
 
-| 프로젝트 | 설명 | 수상 | 링크 |
+| 프로젝트 | 설명 | 대회 성과 | 링크 |
 |:--------|:----|:----:|:----:|
 | **마음의 책장** | 학대 피해 아동 심리 치유 AI 동화 플랫폼 | - | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/ReadyToWorkNow/maum-chaekjang) |
 | **NEXT FIT** | AI 기반 신입 개발자 취업 준비 플랫폼 | - | - |
@@ -232,6 +233,7 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | **모두잇길** | 관광약자 맞춤 무장애 여행 일정 플래너 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-46E3B7?style=flat-square&logo=render&logoColor=black)](https://modooitgil.onrender.com) |
 | **성평등 AI 안전 프롬프트** | 생성형 AI가 성별 편향·위험 요청에 안전하게 답하도록 하는 시스템 프롬프트 설계 | 🏅 챌린저상 | [![Portfolio](https://img.shields.io/badge/Portfolio-2349C8?style=flat-square&logo=vercel&logoColor=white)](https://shinjuyong-portfolio.vercel.app/projects/gender-fair-ai) |
 | **온소리** | 시각장애·저시력 청년을 위한 종이 서류 음성 안내 AI 서비스 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-000000?style=flat-square&logo=vercel&logoColor=white)](https://onsori.vercel.app) |
+| **달빛신호등** | 달빛야장 상권의 야간 민원 위험을 미리 알리고 접수부터 회신까지 돕는 서비스 | 본선 진출 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/skala4-gwangju-3-3/dalbit-signal) |
 
 </div>
 
