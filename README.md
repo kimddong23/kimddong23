@@ -233,7 +233,6 @@ Portfolio: https://shinjuyong-portfolio.vercel.app
 | **모두잇길** | 관광약자 맞춤 무장애 여행 일정 플래너 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-46E3B7?style=flat-square&logo=render&logoColor=black)](https://modooitgil.onrender.com) |
 | **성평등 AI 안전 프롬프트** | 생성형 AI가 성별 편향·위험 요청에 안전하게 답하도록 하는 시스템 프롬프트 설계 | 🏅 챌린저상 | [![Portfolio](https://img.shields.io/badge/Portfolio-2349C8?style=flat-square&logo=vercel&logoColor=white)](https://shinjuyong-portfolio.vercel.app/projects/gender-fair-ai) |
 | **온소리** | 시각장애·저시력 청년을 위한 종이 서류 음성 안내 AI 서비스 | 🥉 우수상 | [![Service](https://img.shields.io/badge/Service-000000?style=flat-square&logo=vercel&logoColor=white)](https://onsori.vercel.app) |
-| **달빛신호등** | 달빛야장 상권의 야간 민원 위험을 미리 알리고 접수부터 회신까지 돕는 서비스 | 본선 진출 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/skala4-gwangju-3-3/dalbit-signal) |
 
 </div>
 
